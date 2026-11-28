@@ -6,7 +6,8 @@ A small storefront demo with HTML pages and JavaScript, plus an Express API for 
 
 - index.html, shop.html, product.html, cart.html, track.html — storefront pages
 - script.js, style.css — browser behavior and styling
-- products.js.json — sample product catalog
+- products.js.json — sample product catalog used by the API
+- package.json — Express and CORS dependencies and start command
 - server.js — Express API on port 5000
 
 ## Run the API
