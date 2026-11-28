@@ -5,7 +5,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-let products = JSON.parse(fs.readFileSync("products.json","utf-8"));
+let products = JSON.parse(fs.readFileSync(__dirname + "/products.js.json","utf-8"));
 let cart = [];
 let orders = [];
 
